@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sales History</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Sales History</h2>
+
+<button onclick="loadSales()">View Sales</button>
+
+<div id="sales"></div>
+
+<script>
+async function loadSales(){
+
+const res = await fetch("http://localhost:5000/sales");
+const data = await res.json();
+
+let output = "";
+
+data.forEach(s=>{
+output += `<p>${s.productName} - ${s.quantity} - ${s.totalPrice}</p>`;
+});
+
+document.getElementById("sales").innerHTML = output;
+
+}
+</script>
+
+</body>
+</html>

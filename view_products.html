@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>View Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Product List</h2>
+
+<button onclick="loadProducts()">Load Products</button>
+
+<div id="products"></div>
+
+<script>
+async function loadProducts(){
+
+const res = await fetch("http://localhost:5000/products");
+const data = await res.json();
+
+let output = "";
+
+data.forEach(p=>{
+output += `<p>${p.name} - ${p.price} - ${p.quantity}</p>`;
+});
+
+document.getElementById("products").innerHTML = output;
+
+}
+</script>
+
+</body>
+</html>

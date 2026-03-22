@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sales Entry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input id="pname" placeholder="Product Name"><br><br>
+<input id="qty" placeholder="Quantity"><br><br>
+<input id="total" placeholder="Total Price"><br><br>
+
+<button onclick="addSale()">Add Sale</button>
+
+<div class="navbar">
+<h2>Stationery Store</h2>
+
+<div class="nav-links">
+<a href="dashboard.html">Dashboard</a>
+<a href="add_product.html">Add Product</a>
+<a href="products.html">Products</a>
+<a href="sales.html">Sales</a>
+</div>
+</div>
+
+<h2 class="title">Sales Entry</h2>
+
+<div class="form-box">
+
+<form>
+
+<label>Product Name</label>
+<input type="text">
+
+<label>Quantity</label>
+<input type="number">
+
+<label>Total Price</label>
+<input type="number">
+
+<button>Submit Sale</button>
+
+</form>
+
+</div>
+<script>
+async function addSale(){
+
+const productName = document.getElementById("pname").value;
+const quantity = document.getElementById("qty").value;
+const totalPrice = document.getElementById("total").value;
+
+await fetch("http://localhost:5000/add-sale",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body: JSON.stringify({productName, quantity, totalPrice})
+});
+
+alert("Sale Recorded");
+
+}
+</script>
+
+</body>
+</html>

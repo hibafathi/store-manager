@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Product</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input id="name" placeholder="Product Name">
+<input id="price" placeholder="Price">
+<input id="quantity" placeholder="Quantity">
+
+<button onclick="addProduct()">Add Product</button>
+    <div class="navbar">
+<h2>Stationery Store</h2>
+
+<div class="nav-links">
+<a href="dashboard.html">Dashboard</a>
+<a href="add_product.html">Add Product</a>
+<a href="products.html">Products</a>
+<a href="sales.html">Sales</a>
+</div>
+</div>
+
+<h2 class="title">Add Stationery Product</h2>
+
+<div class="form-box">
+
+<form>
+
+<label>Product Name</label>
+<input type="text">
+
+<label>Category</label>
+<input type="text">
+
+<label>Price</label>
+<input type="number">
+
+<label>Quantity</label>
+<input type="number">
+
+<button>Add Product</button>
+
+</form>
+
+</div>
+<script>
+async function addProduct(){
+
+const name = document.getElementById("name").value;
+const price = document.getElementById("price").value;
+const quantity = document.getElementById("quantity").value;
+
+await fetch("http://localhost:5000/add-product",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body: JSON.stringify({name, price, quantity})
+});
+
+alert("Product Added");
+
+}
+</script>
+</body>
+</html>

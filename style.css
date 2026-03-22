@@ -1,0 +1,172 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+margin:0;
+padding:0;
+}
+
+/* Login Page */
+
+.login-container{
+width:300px;
+margin:120px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.login-container h2{
+text-align:center;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#2c7be5;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1a5edb;
+}
+
+/* Dashboard */
+
+.title{
+text-align:center;
+margin-top:40px;
+}
+
+.menu{
+width:300px;
+margin:40px auto;
+display:flex;
+flex-direction:column;
+}
+
+.menu a{
+text-decoration:none;
+background:#2c7be5;
+color:white;
+padding:12px;
+margin:10px;
+text-align:center;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#1a5edb;
+}
+
+/* Form Page */
+
+.form-box{
+width:350px;
+margin:40px auto;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#2c7be5;
+color:white;
+padding:15px 30px;
+}
+
+.nav-links a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.nav-links a:hover{
+text-decoration:underline;
+}
+
+/* Table */
+
+table{
+width:70%;
+margin:40px auto;
+border-collapse:collapse;
+background:white;
+}
+
+th, td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+
+th{
+background:#2c7be5;
+color:white;
+}
+body
+ {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #4CAF50;
+    border-radius: 5px;
+}
+
+.card p {
+    margin: 5px 0;
+}
