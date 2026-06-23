@@ -29,8 +29,7 @@ store_managment/
 ├── sales-history.html
 └── style.css
 ⚙️ Installation & Setup
-1️⃣ Clone Repository
-git clone https://github.com/your-username/your-repo-name.git
+
 2️⃣ Open Project
 
 Open in VS Code
